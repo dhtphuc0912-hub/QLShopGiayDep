@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
+using System.Configuration;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,7 +11,7 @@ namespace QLShopGiayDep_DAO
 {
     public static class DataProvider
     {
-        static string strChuoiKetNoi = "Data Source=.\\SQLEXPRESS01;Initial Catalog=QuanLyShopGiay;Integrated Security=True;";
+        static string strChuoiKetNoi = ConfigurationManager.ConnectionStrings["QuanLyShopGiay"].ConnectionString;
 
         public static SqlConnection TaoKetNoi()
         {

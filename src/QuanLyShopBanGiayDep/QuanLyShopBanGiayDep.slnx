@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="QLShopGiayDep_BUS/QLShopGiayDep_BUS.csproj" Id="f51bfe6e-a22f-4405-a404-0aca951c8c7d" />
+  <Project Path="QLShopGiayDep_DAO/QLShopGiayDep_DAO.csproj" Id="3966c443-2ce0-4db2-b200-b7333c9d5b27" />
+  <Project Path="QLShopGiayDep_DTO/QLShopGiayDep_DTO.csproj" Id="8c3aee16-a7ce-4fc1-a3eb-17a5f05d6bf0" />
+  <Project Path="QLShopGiayDep_GUI/QLShopGiayDep_GUI.csproj" Id="6d4dc0f7-4efe-4d11-be36-65f3d3da0645" />
+</Solution>

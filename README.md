@@ -63,7 +63,7 @@ QLShopGiayDep/
    git clone https://github.com/dhtphuc0912-hub/QLShopGiayDep.git
    ```
 2. Mở SSMS, kết nối vào SQL Server của bạn, mở file `database/Nhom02_Data.sql` và bấm Execute. Script sẽ tạo database `QuanLyShopGiay` cùng dữ liệu mẫu.
-3. Sửa chuỗi kết nối cho khớp với tên SQL Server trên máy bạn, trong file
+3. Sửa chuỗi kết nối cho khớp với tên SQL Server trên máy bạn, trong file `src/QuanLyShopBanGiayDep/QLShopGiayDep_GUI/App.config`, mục `connectionStrings`, khóa `QuanLyShopGiay`. Mặc định đang là `Data Source=.\SQLEXPRESS01`. Nhiều máy dùng `.\SQLEXPRESS`.
    `src/QuanLyShopBanGiayDep/QLShopGiayDep_DAO/DataProvider.cs`, biến `strChuoiKetNoi`.
    Mặc định đang là `Data Source=.\SQLEXPRESS01`. Nhiều máy dùng `.\SQLEXPRESS`.
 4. Mở `src/QuanLyShopBanGiayDep/QuanLyShopBanGiayDep.slnx` bằng Visual Studio. Lần đầu, Visual Studio sẽ tự tải lại các gói NuGet (ReportViewer, SqlServer.Types).
@@ -80,7 +80,6 @@ QLShopGiayDep/
 
 ## Hạn chế và hướng phát triển
 
-- Chuỗi kết nối đang nằm trong mã nguồn, cần chuyển sang `App.config`
 - Mật khẩu chưa được băm
 - Ảnh sản phẩm lưu theo tên file trong thư mục `DuLieu`, chưa có chức năng tải ảnh lên từ ứng dụng
 

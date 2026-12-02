@@ -2,13 +2,17 @@
 
 Ứng dụng desktop quản lý cửa hàng giày dép (bán hàng tại quầy, quản lý sản phẩm, kho, khuyến mãi, nhân viên và báo cáo), xây dựng bằng **C# Windows Forms** theo mô hình **3 lớp**. Đây là đồ án nhóm môn lập trình Windows.
 
-> Phần việc của tôi trong nhóm: **<-	Hoàn thiện giao diện admin; Hoàn thiện giao diện admin;	Hoàn thiện chức năng: Quản lý sinh viên:Thêm/Xóa/Sửa,tiềm kiếm(theo tên),báo cáo lương.	Quản lý khuyến mãi:tìm kiếm, Thêm/Xóa/Sửa. Thông kê doanh thu:tìm kếm(theo ngày, tên khách hàng, mã hd), xuất file csv, hiển thị đồ thị.->**
+> **Phần việc của tôi trong nhóm:** hoàn thiện giao diện admin; quản lý nhân viên (thêm/sửa/xóa, tìm kiếm theo tên, báo cáo lương); quản lý khuyến mãi (tìm kiếm, thêm/sửa/xóa); thống kê doanh thu (tìm kiếm theo ngày, tên khách hàng, mã hóa đơn; xuất file CSV; hiển thị đồ thị).
 
 ## Ảnh chụp màn hình
 
-<!-- Chụp 3-4 màn hình (đăng nhập, bán hàng, quản lý sản phẩm, báo cáo), lưu vào docs/screenshots/ rồi bỏ dấu chú thích ở các dòng dưới -->
-<!-- ![Đăng nhập](docs/screenshots/dang-nhap.png) -->
-<!-- ![Bán hàng](docs/screenshots/ban-hang.png) -->
+![Màn hình 1](docs/screenshots/image1.png)
+
+![Màn hình 2](docs/screenshots/image2.png)
+
+![Màn hình 3](docs/screenshots/image3.png)
+
+![Màn hình 4](docs/screenshots/image4.png)
 
 ## Chức năng
 
@@ -18,7 +22,7 @@
 - Quản lý kho
 - Quản lý khuyến mãi
 - Quản lý nhân viên, báo cáo lương
-- Thống kê và báo cáo doanh thu (ReportViewer, RDLC)
+- Thống kê doanh thu (tìm kiếm, xuất CSV, biểu đồ) và báo cáo in ấn (ReportViewer, RDLC)
 
 ## Công nghệ
 
@@ -82,4 +86,4 @@ QLShopGiayDep/
 
 ## Tác giả
 
-Đồ án nhóm, Cao Thắng. Thành viên: **<Phúc,Nhật,Huy,Quỳnh>**
+Đồ án nhóm, Cao Thắng. Thành viên: Phúc, Nhật, Huy, Quỳnh
